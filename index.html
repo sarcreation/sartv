@@ -50,7 +50,7 @@ header{padding:20px 0}
       <h1>Ton IPTV, dans une vraie interface.</h1>
       <p>Films, séries et direct rangés comme sur une plateforme de streaming, avec aperçus vidéo, reprise de lecture, sous-titres et choix de la langue.</p>
       <a class="btn" href="SARTV.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger l'APK</a>
-      <p class="small">7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · Version 4.0 · Android 5 ou plus récent</p>
+      <p class="small">7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · Version 4.1 · Android 5 ou plus récent</p>
     </div>
     <div class="shots" aria-hidden="true">
       <img class="tv" src="tele.jpg" alt="">
@@ -107,15 +107,81 @@ ol{margin:0;padding-left:22px}li{margin:8px 0}li b{color:var(--acc);font-weight:
       <div>
         <h3>Sur ta télé Android TV ou Google TV</h3>
         <ol>
-          <li>Dans <b>Paramètres › Système › À propos</b>, clique 7 fois sur « Build » pour activer le mode développeur.</li>
-          <li>Installe <b>Send Files to TV</b> depuis le Play Store, sur la télé et sur ton téléphone.</li>
-          <li>Télécharge SARTV.apk sur ton téléphone et envoie-le à la télé avec Send Files to TV.</li>
-          <li>Ouvre le fichier sur la télé, autorise les <b>sources inconnues</b> si on te le demande, puis <b>Installer</b>.</li>
+          <li>Installe l'appli <b>Downloader</b> depuis le Play Store de la télé.</li>
+          <li>Autorise Downloader à installer des applis (détails dans le tuto ci-dessous).</li>
+          <li>Dans Downloader, tape <b>sarcreation.github.io/sartv/SARTV.apk</b> puis <b>Go</b>.</li>
+          <li>Clique <b>Installer</b>, puis <b>Ouvrir</b>. <a href="#tele">Tuto pas à pas ↓</a></li>
         </ol>
       </div>
     </div>
     <p class="note">Après les 7 jours d'essai, SARTV te propose d'acheter une licence à 10 € par an sur <a href="https://chacal15.gumroad.com/l/sartv">Gumroad</a>. Ta clé arrive par e-mail et marche sur 2 appareils.</p>
     <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Roku, LG et Samsung n'utilisent pas d'APK.</p>
+  </div>
+</section>
+
+<style>
+.tuto{padding:64px 0;border-top:1px solid var(--line)}
+.tuto h2{font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+.tuto .lead{color:#d3d5da;font-size:18px;max-width:62ch;margin:0 0 28px}
+.steps{display:grid;gap:14px;counter-reset:s;max-width:820px}
+.steps>div{background:var(--panel);border-radius:16px;padding:20px 22px 20px 74px;position:relative}
+.steps>div::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#17100b;font-weight:850;display:grid;place-items:center;font-size:19px}
+.steps h3{margin:0 0 6px;font-size:19px;font-stretch:110%}
+.steps p{margin:6px 0 0;color:var(--dim)}
+.steps p b,.steps li b{color:var(--ink);font-weight:650}
+.steps ul{margin:8px 0 0;padding-left:20px;color:var(--dim)}
+.steps li{margin:4px 0}
+code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--acc);font-size:.95em;word-break:break-all}
+.tuto details{max-width:820px;margin-top:22px;background:var(--panel);border-radius:16px;padding:16px 22px}
+.tuto summary{cursor:pointer;font-weight:700}
+.tuto details p,.tuto details li{color:var(--dim)}
+</style>
+<section class="tuto" id="tele">
+  <div class="wrap">
+    <h2>Tuto : installer SARTV sur ta télé</h2>
+    <p class="lead">Pour les télés <b>TCL, Sony, Philips, Hisense, Xiaomi</b>, la box <b>Chromecast avec Google TV</b> et toutes les télés <b>Android TV / Google TV</b>. Compte 5 minutes, tout se fait avec la télécommande, sans ordinateur.</p>
+    <div class="steps">
+      <div><h3>Installe Downloader</h3>
+        <p>Sur la télé, ouvre le <b>Play Store</b> (ou l'onglet <b>Applications</b> sur Google TV), cherche <b>Downloader</b> (l'appli orange de AFTVnews) et installe-la. Elle est gratuite.</p></div>
+      <div><h3>Active le mode développeur</h3>
+        <p>Va dans <b>Paramètres › Système › À propos</b>, descends jusqu'à <b>Build du système d'exploitation Android TV</b> et clique dessus <b>7 fois</b> de suite. Un message te dit « Vous êtes maintenant développeur ».</p>
+        <p>Sur certaines télés Sony plus anciennes, c'est <b>Paramètres › Préférences de l'appareil › À propos › Build</b>.</p></div>
+      <div><h3>Autorise Downloader à installer des applis</h3>
+        <p>Va dans <b>Paramètres › Applications › Sécurité et restrictions › Sources inconnues</b> et active <b>Downloader</b>.</p>
+        <p>Sur une télé Android TV plus ancienne : <b>Paramètres › Préférences de l'appareil › Sécurité et restrictions › Sources inconnues</b>.</p></div>
+      <div><h3>Télécharge SARTV</h3>
+        <p>Ouvre Downloader, accepte l'accès aux fichiers s'il le demande, puis dans la case d'adresse tape :</p>
+        <p><code>sarcreation.github.io/sartv/SARTV.apk</code></p>
+        <p>Clique <b>Go</b>. Le téléchargement prend quelques secondes.</p></div>
+      <div><h3>Installe et ouvre</h3>
+        <p>La télé te propose d'installer SARTV : clique <b>Installer</b>, puis <b>Ouvrir</b>. Si elle affiche un avertissement, c'est normal, SARTV ne vient pas du Play Store. Choisis <b>Installer quand même</b>.</p>
+        <p>Tu peux ensuite supprimer le fichier dans Downloader pour libérer de la place. SARTV apparaît dans tes applis.</p></div>
+      <div><h3>Entre ton abonnement</h3>
+        <ul>
+          <li>Tu as un <b>nom d'utilisateur</b>, un <b>mot de passe</b> et une <b>adresse</b> : choisis <b>Xtream</b>. Tape l'adresse avec le <code>http://</code> et le port s'il y en a un (exemple : <code>http://serveur.com:8080</code>).</li>
+          <li>Tu as un seul long lien qui finit par <b>.m3u</b> ou contient <b>get.php</b> : choisis <b>Lien M3U</b> et colle-le.</li>
+          <li>Respecte les <b>majuscules</b> et les <b>minuscules</b>, sans espace en trop.</li>
+        </ul></div>
+    </div>
+    <details>
+      <summary>Pas de Downloader ? Envoie l'appli depuis ton téléphone</summary>
+      <ol>
+        <li>Installe <b>Send Files to TV</b> sur la télé (Play Store) et sur ton téléphone Android.</li>
+        <li>Fais les étapes 2 et 3 ci-dessus, mais en autorisant <b>Send Files to TV</b> au lieu de Downloader.</li>
+        <li>Télécharge SARTV.apk sur ton téléphone avec le bouton en haut de cette page.</li>
+        <li>Dans Send Files to TV, choisis <b>Envoyer</b> sur le téléphone et <b>Recevoir</b> sur la télé, puis ouvre le fichier reçu et installe.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Ça ne marche pas ?</summary>
+      <ul>
+        <li><b>« Serveur introuvable »</b> : vérifie l'adresse lettre par lettre, avec <code>http://</code> et le port.</li>
+        <li><b>« Identifiants refusés »</b> ou <b>« Accès refusé »</b> : vérifie les majuscules, et que ton abonnement est actif et pas déjà utilisé sur un autre écran.</li>
+        <li><b>L'installation est bloquée</b> : refais l'étape 3, la télé n'autorise pas encore Downloader.</li>
+        <li>Tu as une <b>Fire TV Stick</b> d'Amazon ? Downloader marche pareil : active <b>Applis de sources inconnues</b> dans Paramètres › Ma Fire TV › Options pour les développeurs.</li>
+        <li>Les télés <b>LG</b>, <b>Samsung</b> et <b>Roku</b> n'installent pas d'APK, SARTV n'est pas disponible dessus pour l'instant.</li>
+      </ul>
+    </details>
   </div>
 </section>
 
