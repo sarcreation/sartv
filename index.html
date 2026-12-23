@@ -46,7 +46,7 @@ header{padding:20px 0}
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="tags"><span>7 jours d'essai</span><span>Sans pub</span><span>Android · Android TV · Google TV</span></div>
+      <div class="tags"><span>7 jours d'essai</span><span>Sans pub</span><span>Android · Android TV · Google TV · Samsung</span></div>
       <h1>Ton IPTV, dans une vraie interface.</h1>
       <p>Films, séries et direct rangés comme sur une plateforme de streaming, avec aperçus vidéo, reprise de lecture, sous-titres et choix de la langue.</p>
       <a class="btn" href="SARTV.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger l'APK</a>
@@ -115,7 +115,7 @@ ol{margin:0;padding-left:22px}li{margin:8px 0}li b{color:var(--acc);font-weight:
       </div>
     </div>
     <p class="note">Après les 7 jours d'essai, SARTV te propose d'acheter une licence à 10 € par an sur <a href="https://chacal15.gumroad.com/l/sartv">Gumroad</a>. Ta clé arrive par e-mail et marche sur 2 appareils.</p>
-    <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Roku, LG et Samsung n'utilisent pas d'APK.</p>
+    <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Samsung ont leur propre version (<a href="#samsung">tuto plus bas</a>). Les télés LG et Roku ne sont pas encore prises en charge.</p>
   </div>
 </section>
 
@@ -179,7 +179,40 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
         <li><b>« Identifiants refusés »</b> ou <b>« Accès refusé »</b> : vérifie les majuscules, et que ton abonnement est actif et pas déjà utilisé sur un autre écran.</li>
         <li><b>L'installation est bloquée</b> : refais l'étape 3, la télé n'autorise pas encore Downloader.</li>
         <li>Tu as une <b>Fire TV Stick</b> d'Amazon ? Downloader marche pareil : active <b>Applis de sources inconnues</b> dans Paramètres › Ma Fire TV › Options pour les développeurs.</li>
-        <li>Les télés <b>LG</b>, <b>Samsung</b> et <b>Roku</b> n'installent pas d'APK, SARTV n'est pas disponible dessus pour l'instant.</li>
+        <li>Tu as une télé <b>Samsung</b> ? Elle a sa propre version : <a href="#samsung">tuto Samsung</a>. Les télés <b>LG</b> et <b>Roku</b> ne sont pas encore prises en charge.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="tuto" id="samsung" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>Tuto : télé Samsung</h2>
+    <p class="lead">Les télés Samsung n'installent pas d'APK : elles ont leur propre version de SARTV. Elle n'est pas encore sur le magasin Samsung, donc on l'installe en <b>mode développeur</b>, avec un <b>téléphone Android</b>. Compte 10 minutes la première fois. Le téléphone et la télé doivent être sur la <b>même box / le même Wi-Fi</b>.</p>
+    <p style="margin:0 0 26px"><a class="btn" href="SARTV-Samsung.wgt" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger SARTV pour Samsung</a></p>
+    <div class="steps">
+      <div style="background:var(--bg)"><h3>Note l'adresse IP de ton téléphone</h3>
+        <p>Sur le téléphone : <b>Paramètres › À propos du téléphone › État</b> (ou <b>Informations sur l'état</b>) › <b>Adresse IP</b>. Elle ressemble à <code>192.168.1.25</code>.</p></div>
+      <div style="background:var(--bg)"><h3>Passe la télé en mode développeur</h3>
+        <p>Sur la télé, ouvre l'écran <b>Applications</b> (Apps). Avec la télécommande, tape <b>1 2 3 4 5</b> sur les touches chiffres (ou sur le pavé à l'écran).</p>
+        <p>Une fenêtre <b>Developer mode</b> s'ouvre : mets-le sur <b>On</b>, entre l'adresse IP du téléphone, puis <b>OK</b>.</p>
+        <p>Redémarre la télé : maintiens le bouton <b>marche</b> de la télécommande jusqu'à ce qu'elle s'éteigne et se rallume. En haut de l'écran Applications, « Developer mode » s'affiche.</p></div>
+      <div style="background:var(--bg)"><h3>Installe EasyTizen sur le téléphone</h3>
+        <p>Depuis le <b>Play Store</b> du téléphone. Télécharge aussi <b>SARTV-Samsung.wgt</b> avec le bouton ci-dessus, sur le téléphone.</p></div>
+      <div style="background:var(--bg)"><h3>Envoie SARTV sur la télé</h3>
+        <p>Ouvre EasyTizen, laisse-le trouver ta télé (ou entre l'adresse IP de la télé : <b>Paramètres › Général › Réseau › État du réseau › Paramètres IP</b>).</p>
+        <p>Choisis le fichier <b>SARTV-Samsung.wgt</b> dans tes Téléchargements et lance l'<b>installation</b>. Si la télé demande d'autoriser la connexion, accepte.</p></div>
+      <div style="background:var(--bg)"><h3>Ouvre SARTV et entre ton abonnement</h3>
+        <p>SARTV apparaît dans <b>Applications</b>, tout en bas. Choisis <b>Identifiants Xtream</b> ou <b>Lien M3U</b>, comme sur Android.</p>
+        <p>Après les 7 jours d'essai, scanne le QR code affiché sur la télé pour acheter ta licence, et tape la clé reçue par e-mail (les tirets sont facultatifs).</p></div>
+    </div>
+    <details style="background:var(--bg)">
+      <summary>Ça ne marche pas ?</summary>
+      <ul>
+        <li><b>Le pavé 1 2 3 4 5 ne fait rien</b> : il faut être sur l'écran <b>Applications</b> (pas l'accueil). Sur une télécommande sans chiffres, utilise le pavé numérique à l'écran.</li>
+        <li><b>EasyTizen ne trouve pas la télé</b> : vérifie que l'IP entrée à l'étape 2 est bien celle du téléphone, que les deux sont sur le même Wi-Fi, et que la télé a été redémarrée.</li>
+        <li><b>Pas de téléphone Android ?</b> L'outil gratuit <b>Apps2Samsung</b> fait la même chose depuis un ordinateur Windows : mets l'IP de l'ordinateur à l'étape 2, puis choisis « .wgt personnalisé ».</li>
+        <li>Pour une <b>mise à jour</b>, refais l'étape 4 avec le nouveau fichier : tes réglages et ta licence sont gardés.</li>
       </ul>
     </details>
   </div>
