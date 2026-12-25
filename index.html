@@ -50,7 +50,7 @@ header{padding:20px 0}
       <h1>Ton IPTV, dans une vraie interface.</h1>
       <p>Films, séries et direct rangés comme sur une plateforme de streaming, avec aperçus vidéo, reprise de lecture, sous-titres et choix de la langue.</p>
       <a class="btn" href="SARTV.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger l'APK</a>
-      <p class="small">7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · Version 4.1 · Android 5 ou plus récent</p>
+      <p class="small">7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · Version 4.6 · Android 5 ou plus récent</p>
     </div>
     <div class="shots" aria-hidden="true">
       <img class="tv" src="tele.jpg" alt="">
@@ -115,6 +115,7 @@ ol{margin:0;padding-left:22px}li{margin:8px 0}li b{color:var(--acc);font-weight:
       </div>
     </div>
     <p class="note">Après les 7 jours d'essai, SARTV te propose d'acheter une licence à 10 € par an sur <a href="https://chacal15.gumroad.com/l/sartv">Gumroad</a>. Ta clé arrive par e-mail et marche sur 2 appareils.</p>
+    <p class="note"><b style="color:var(--ink)">Mises à jour automatiques.</b> Une fois SARTV installée, ses menus et ses fiches se mettent à jour tout seuls au démarrage, sans rien réinstaller. Tu peux aussi vérifier dans Réglages › Mises à jour.</p>
     <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Samsung ont leur propre version (<a href="#samsung">tuto plus bas</a>). Les télés LG et Roku ne sont pas encore prises en charge.</p>
   </div>
 </section>
@@ -197,11 +198,17 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
         <p>Sur la télé, ouvre l'écran <b>Applications</b> (Apps). Avec la télécommande, tape <b>1 2 3 4 5</b> sur les touches chiffres (ou sur le pavé à l'écran).</p>
         <p>Une fenêtre <b>Developer mode</b> s'ouvre : mets-le sur <b>On</b>, entre l'adresse IP du téléphone, puis <b>OK</b>.</p>
         <p>Redémarre la télé : maintiens le bouton <b>marche</b> de la télécommande jusqu'à ce qu'elle s'éteigne et se rallume. En haut de l'écran Applications, « Developer mode » s'affiche.</p></div>
-      <div style="background:var(--bg)"><h3>Installe EasyTizen sur le téléphone</h3>
-        <p>Depuis le <b>Play Store</b> du téléphone. Télécharge aussi <b>SARTV-Samsung.wgt</b> avec le bouton ci-dessus, sur le téléphone.</p></div>
+      <div style="background:var(--bg)"><h3>Installe Apps2Samsung sur le téléphone</h3>
+        <p>C'est l'outil gratuit qui envoie l'appli à la télé. Il n'est pas sur le Play Store : <a href="https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v2.8.3/Apps2Samsung-v2.8.3-android.apk"><b>télécharge-le ici</b></a>, ouvre le fichier et accepte l'installation.</p>
+        <p>Télécharge aussi <b>SARTV-Samsung.wgt</b> sur le téléphone, avec le bouton ci-dessus. N'ouvre pas ce fichier, c'est normal si le téléphone ne sait pas le lire.</p></div>
       <div style="background:var(--bg)"><h3>Envoie SARTV sur la télé</h3>
-        <p>Ouvre EasyTizen, laisse-le trouver ta télé (ou entre l'adresse IP de la télé : <b>Paramètres › Général › Réseau › État du réseau › Paramètres IP</b>).</p>
-        <p>Choisis le fichier <b>SARTV-Samsung.wgt</b> dans tes Téléchargements et lance l'<b>installation</b>. Si la télé demande d'autoriser la connexion, accepte.</p></div>
+        <p>Ouvre Apps2Samsung, puis règle l'écran de haut en bas :</p>
+        <ul>
+          <li><b>Category</b> : choisis <b>Autre</b>.</li>
+          <li><b>Application</b> : choisis <b>Custom WGT / TPK</b>, puis prends <b>SARTV-Samsung.wgt</b> dans tes Téléchargements. L'écran affiche « Paquet personnalisé prêt ».</li>
+          <li><b>Sélectionner le téléviseur</b> : ta télé doit apparaître. Sinon, touche <b>Rescan</b>.</li>
+        </ul>
+        <p>Touche <b>Télécharger et installer</b>. Si l'outil te demande de te connecter, utilise un compte Samsung : c'est la télé qui l'exige pour accepter une appli hors magasin.</p></div>
       <div style="background:var(--bg)"><h3>Ouvre SARTV et entre ton abonnement</h3>
         <p>SARTV apparaît dans <b>Applications</b>, tout en bas. Choisis <b>Identifiants Xtream</b> ou <b>Lien M3U</b>, comme sur Android.</p>
         <p>Après les 7 jours d'essai, scanne le QR code affiché sur la télé pour acheter ta licence, et tape la clé reçue par e-mail (les tirets sont facultatifs).</p></div>
@@ -210,9 +217,9 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
       <summary>Ça ne marche pas ?</summary>
       <ul>
         <li><b>Le pavé 1 2 3 4 5 ne fait rien</b> : il faut être sur l'écran <b>Applications</b> (pas l'accueil). Sur une télécommande sans chiffres, utilise le pavé numérique à l'écran.</li>
-        <li><b>EasyTizen ne trouve pas la télé</b> : vérifie que l'IP entrée à l'étape 2 est bien celle du téléphone, que les deux sont sur le même Wi-Fi, et que la télé a été redémarrée.</li>
-        <li><b>Pas de téléphone Android ?</b> L'outil gratuit <b>Apps2Samsung</b> fait la même chose depuis un ordinateur Windows : mets l'IP de l'ordinateur à l'étape 2, puis choisis « .wgt personnalisé ».</li>
-        <li>Pour une <b>mise à jour</b>, refais l'étape 4 avec le nouveau fichier : tes réglages et ta licence sont gardés.</li>
+        <li><b>Apps2Samsung ne trouve pas la télé</b> : vérifie que l'IP entrée à l'étape 2 est bien celle du téléphone, que les deux sont sur le même Wi-Fi, et que la télé a été redémarrée. Si ça ne suffit pas, débranche la télé 15 secondes.</li>
+        <li><b>Pas de téléphone Android ?</b> <b>Apps2Samsung</b> existe aussi <a href="https://github.com/Apps2Samsung/Apps2Samsung/releases">pour ordinateur</a> : mets l'IP de l'ordinateur à l'étape 2, le reste est pareil.</li>
+        <li><b>Et les mises à jour ?</b> À partir de la version 1.5, SARTV se met à jour toute seule au démarrage. Si tu as une version plus ancienne, refais l'étape 4 une fois avec le nouveau fichier.</li>
       </ul>
     </details>
   </div>
@@ -234,7 +241,7 @@ footer strong{color:var(--ink)}
   const feats = [
     ["Accueil façon streaming", "Grande affiche, rangées qui défilent et badge « Nouveau » sur les derniers ajouts."],
     ["Films, séries et direct", "Tout est rangé par catégorie, avec les saisons et les épisodes des séries."],
-    ["Aperçus vidéo", "La fiche d'un film lance un aperçu muet, avec le résumé et la note."],
+    ["Aperçus vidéo", "Reste une seconde sur une affiche : l'aperçu du film démarre, avec le son si tu veux."],
     ["Reprise de lecture", "Un film ou un épisode repart là où tu t'es arrêté."],
     ["Ma liste et recherche", "Garde tes favoris et cherche dans toute ta liste, avec ou sans accents."],
     ["Pensé pour la télécommande", "Tout se fait avec les flèches et OK, et Haut/Bas change de chaîne en direct."]
