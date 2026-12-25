@@ -1,0 +1,5 @@
+SARTV affiche les images de l'avance rapide et convertit le son de certains films avec FFmpeg 6.1.1 (https://ffmpeg.org), sous licence LGPL version 2.1 ou ulterieure.
+FFmpeg est utilise sans modification, dans les fichiers separes vignettes.js et son-*.json, qui peuvent etre remplaces.
+Le code source de FFmpeg 6.1.1 est disponible sur https://ffmpeg.org/releases/ ; les petits programmes d'appel (glue.c, son.c) et les
+options de construction sont fournis sur demande aupres de l'editeur de SARTV.
+Texte de la licence : https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
