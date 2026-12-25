@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SARTV – lecteur IPTV pour Android et Android TV</title>
-<meta name="description" content="SARTV est un lecteur IPTV sans pub pour Android, Android TV et Google TV. Aucune chaîne incluse : utilise ton propre abonnement.">
-<meta property="og:title" content="SARTV – lecteur IPTV, 7 jours d'essai">
-<meta property="og:description" content="Films, séries et direct dans une vraie interface. Android, Android TV et Google TV.">
+<title>SARTV – lecteur IPTV pour Android, Samsung, LG et PC</title>
+<meta name="description" content="SARTV est un lecteur IPTV sans pub pour télés Samsung, LG, Android TV et Google TV, tablettes, téléphones Android et PC. Aucune chaîne incluse : utilise ton propre abonnement.">
+<meta property="og:title" content="SARTV – lecteur IPTV">
+<meta property="og:description" content="Films, séries et direct dans une vraie interface. Android, Android TV, Google TV, Samsung, LG et PC.">
 <meta property="og:image" content="tele.jpg">
 <link rel="icon" href="icone.png">
 <style>
@@ -19,6 +19,7 @@ a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .logo{font-size:26px;font-weight:900}.logo b{color:var(--acc)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:28px;background:var(--acc);color:#17100b;font-weight:750;font-size:18px;text-decoration:none}
+b,code{overflow-wrap:anywhere}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .btn svg{width:22px;height:22px;fill:currentColor}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -34,6 +35,8 @@ header{padding:20px 0}
 .hero p{color:#d3d5da;font-size:19px;max-width:30em;margin:18px 0 28px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .tags span{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:6px 14px;font-size:14px;font-weight:600}
+.btn.alt{background:var(--line);color:var(--ink);margin-left:8px}
+@media(max-width:480px){.btn.alt{margin:12px 0 0}}
 .tags span:first-child{background:var(--acc);border-color:var(--acc);color:#17100b}
 .small{color:var(--dim);font-size:14px;margin-top:14px}
 .shots{position:relative;height:520px}
@@ -46,15 +49,43 @@ header{padding:20px 0}
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="tags"><span>7 jours d'essai</span><span>Sans pub</span><span>Android · Android TV · Google TV · Samsung</span></div>
+      <div class="tags"><!--L--><span>7 jours d'essai</span><!--/L--><span>Sans pub</span><span>Android · Android TV · Google TV · Samsung · LG · PC</span></div>
       <h1>Ton IPTV, dans une vraie interface.</h1>
-      <p>Films, séries et direct rangés comme sur une plateforme de streaming, avec aperçus vidéo, reprise de lecture, sous-titres et choix de la langue.</p>
+      <p>Films, séries et direct rangés comme sur une plateforme de streaming, avec le programme des chaînes, les aperçus vidéo, la reprise de lecture, les sous-titres et le choix de la langue.</p>
       <a class="btn" href="SARTV.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger l'APK</a>
-      <p class="small">7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · Version 4.8 · Android 5 ou plus récent</p>
+      <a class="btn alt" href="#appareils">Ma télé, mon PC</a>
+      <p class="small"><!--L-->7 jours d'essai gratuit, sans carte bancaire, puis 10 € par an · <!--/L-->Android : version 4.9, Android 5 ou plus récent</p>
     </div>
     <div class="shots" aria-hidden="true">
       <img class="tv" src="tele.jpg" alt="">
       <img class="tel" src="tel.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<style>
+.app{padding:64px 0;border-top:1px solid var(--line)}
+.app h2{font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+.app .lead{color:#d3d5da;font-size:18px;max-width:62ch;margin:0 0 28px}
+.choix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.choix a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none}
+.choix a:hover,.choix a:focus-visible{border-color:var(--acc)}
+.choix b{display:block;font-size:19px;font-stretch:110%;font-weight:750}
+.choix span{display:block;color:var(--dim);margin-top:4px}
+.choix i{display:block;font-style:normal;color:var(--acc);font-weight:650;margin-top:12px}
+@media(max-width:820px){.choix{grid-template-columns:1fr}}
+</style>
+<section class="app" id="appareils">
+  <div class="wrap">
+    <h2>Choisis ton appareil</h2>
+    <p class="lead">SARTV a une version pour chaque grande famille de télés, et une solution pour les autres.</p>
+    <div class="choix">
+      <a href="#tele"><b>Android TV et Google TV</b><span>Sony, Philips, TCL, Xiaomi, Chromecast avec Google TV…</span><i>Voir le tuto</i></a>
+      <a href="#samsung"><b>Télé Samsung</b><span>Modèles de 2018 et après</span><i>Voir le tuto</i></a>
+      <a href="#lg"><b>Télé LG</b><span>Télés LG connectées (webOS)</span><i>Voir le tuto</i></a>
+      <a href="#autres"><b>Une autre télé</b><span>Avec une prise HDMI et une clé Google TV</span><i>Voir la solution</i></a>
+      <a href="#pc"><b>PC Windows</b><span>Windows 10 et 11</span><i>Télécharger</i></a>
+      <a href="SARTV.apk" download><b>Téléphone ou tablette</b><span>Android 5 ou plus récent</span><i>Télécharger l'APK</i></a>
     </div>
   </div>
 </section>
@@ -114,9 +145,9 @@ ol{margin:0;padding-left:22px}li{margin:8px 0}li b{color:var(--acc);font-weight:
         </ol>
       </div>
     </div>
-    <p class="note">Après les 7 jours d'essai, SARTV te propose d'acheter une licence à 10 € par an sur <a href="https://chacal15.gumroad.com/l/sartv">Gumroad</a>. Ta clé arrive par e-mail et marche sur 2 appareils.</p>
+    <!--L--><p class="note">Après les 7 jours d'essai, SARTV te propose d'acheter une licence à 10 € par an sur <a href="https://chacal15.gumroad.com/l/sartv">Gumroad</a>. Ta clé arrive par e-mail et marche sur 2 appareils.</p><!--/L-->
     <p class="note"><b style="color:var(--ink)">Mises à jour automatiques.</b> Une fois SARTV installée, ses menus et ses fiches se mettent à jour tout seuls au démarrage, sans rien réinstaller. Tu peux aussi vérifier dans Réglages › Mises à jour.</p>
-    <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Samsung ont leur propre version (<a href="#samsung">tuto plus bas</a>). Les télés LG et Roku ne sont pas encore prises en charge.</p>
+    <p class="note">Android peut afficher un avertissement, car SARTV ne vient pas du Play Store : c'est normal. Les télés Samsung ont leur propre version (<a href="#samsung">tuto Samsung</a>), les télés LG aussi (<a href="#lg">tuto LG</a>). Ta télé n'est dans aucun tuto ? Il y a <a href="#autres">une solution en HDMI</a>.</p>
   </div>
 </section>
 
@@ -139,8 +170,8 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
 </style>
 <section class="tuto" id="tele">
   <div class="wrap">
-    <h2>Tuto : installer SARTV sur ta télé</h2>
-    <p class="lead">Pour les télés <b>TCL, Sony, Philips, Hisense, Xiaomi</b>, la box <b>Chromecast avec Google TV</b> et toutes les télés <b>Android TV / Google TV</b>. Compte 5 minutes, tout se fait avec la télécommande, sans ordinateur.</p>
+    <h2>Tuto : Android TV et Google TV</h2>
+    <p class="lead">Pour les télés <b>Sony, Philips, TCL, Xiaomi</b> et les autres marques sous Android TV ou Google TV, la box <b>Chromecast avec Google TV</b>, et les clés et boîtiers <b>Google TV</b>. Compte 5 minutes, tout se fait avec la télécommande, sans ordinateur.</p>
     <div class="steps">
       <div><h3>Installe Downloader</h3>
         <p>Sur la télé, ouvre le <b>Play Store</b> (ou l'onglet <b>Applications</b> sur Google TV), cherche <b>Downloader</b> (l'appli orange de AFTVnews) et installe-la. Elle est gratuite.</p></div>
@@ -180,7 +211,7 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
         <li><b>« Identifiants refusés »</b> ou <b>« Accès refusé »</b> : vérifie les majuscules, et que ton abonnement est actif et pas déjà utilisé sur un autre écran.</li>
         <li><b>L'installation est bloquée</b> : refais l'étape 3, la télé n'autorise pas encore Downloader.</li>
         <li>Tu as une <b>Fire TV Stick</b> d'Amazon ? Downloader marche pareil : active <b>Applis de sources inconnues</b> dans Paramètres › Ma Fire TV › Options pour les développeurs.</li>
-        <li>Tu as une télé <b>Samsung</b> ? Elle a sa propre version : <a href="#samsung">tuto Samsung</a>. Les télés <b>LG</b> et <b>Roku</b> ne sont pas encore prises en charge.</li>
+        <li>Tu as une télé <b>Samsung</b> ? Elle a sa propre version : <a href="#samsung">tuto Samsung</a>. Une télé <b>LG</b> aussi : <a href="#lg">tuto LG</a>. Une autre marque : <a href="#autres">la solution en HDMI</a>.</li>
       </ul>
     </details>
   </div>
@@ -211,7 +242,7 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
         <p>Touche <b>Télécharger et installer</b>. Si l'outil te demande de te connecter, utilise un compte Samsung : c'est la télé qui l'exige pour accepter une appli hors magasin.</p></div>
       <div style="background:var(--bg)"><h3>Ouvre SARTV et entre ton abonnement</h3>
         <p>SARTV apparaît dans <b>Applications</b>, tout en bas. Choisis <b>Identifiants Xtream</b> ou <b>Lien M3U</b>, comme sur Android.</p>
-        <p>Après les 7 jours d'essai, scanne le QR code affiché sur la télé pour acheter ta licence, et tape la clé reçue par e-mail (les tirets sont facultatifs).</p></div>
+        <!--L--><p>Après les 7 jours d'essai, scanne le QR code affiché sur la télé pour acheter ta licence, et tape la clé reçue par e-mail (les tirets sont facultatifs).</p><!--/L--></div>
     </div>
     <details style="background:var(--bg)">
       <summary>Ça ne marche pas ?</summary>
@@ -219,9 +250,74 @@ code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 
         <li><b>Le pavé 1 2 3 4 5 ne fait rien</b> : il faut être sur l'écran <b>Applications</b> (pas l'accueil). Sur une télécommande sans chiffres, utilise le pavé numérique à l'écran.</li>
         <li><b>Apps2Samsung ne trouve pas la télé</b> : vérifie que l'IP entrée à l'étape 2 est bien celle du téléphone, que les deux sont sur le même Wi-Fi, et que la télé a été redémarrée. Si ça ne suffit pas, débranche la télé 15 secondes.</li>
         <li><b>Pas de téléphone Android ?</b> <b>Apps2Samsung</b> existe aussi <a href="https://github.com/Apps2Samsung/Apps2Samsung/releases">pour ordinateur</a> : mets l'IP de l'ordinateur à l'étape 2, le reste est pareil.</li>
-        <li><b>Et les mises à jour ?</b> À partir de la version 1.5, SARTV se met à jour toute seule au démarrage. Si tu as une version plus ancienne, refais l'étape 4 une fois avec le nouveau fichier.</li>
+        <li><b>Et les mises à jour ?</b> SARTV se met à jour toute seule au démarrage. Si tu ne vois pas « Mises à jour » dans ses Réglages, ta version est trop ancienne : refais l'étape 4 une fois avec le nouveau fichier.</li>
       </ul>
     </details>
+  </div>
+</section>
+
+<section class="tuto" id="lg">
+  <div class="wrap">
+    <h2>Tuto : télé LG</h2>
+    <p class="lead">Les télés LG ont aussi leur propre version de SARTV. On l'installe en <b>mode développeur</b>, avec une <b>tablette ou un téléphone Android</b>, sans ordinateur. Compte 15 minutes la première fois. La télé et la tablette doivent être sur le <b>même Wi-Fi</b>.</p>
+    <p style="margin:0 0 26px"><a class="btn" href="installer-sartv.sh" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger SARTV pour LG</a></p>
+    <div class="steps">
+      <div><h3>Crée un compte développeur LG</h3>
+        <p>C'est gratuit : inscris-toi sur <code>webostv.developer.lge.com</code> et valide l'e-mail reçu.</p></div>
+      <div><h3>Prépare la télé</h3>
+        <p>Dans le magasin de la télé, installe l'appli <b>Developer Mode</b>, ouvre-la et connecte-toi avec ton compte LG.</p>
+        <p>Mets <b>Dev Mode Status</b> sur <b>ON</b> : la télé redémarre. Rouvre l'appli et active <b>Key Server</b>. Laisse l'écran affiché : tu as besoin de l'<b>adresse IP</b> et du <b>Passphrase</b>.</p></div>
+      <div><h3>Installe Termux sur la tablette</h3>
+        <p>Télécharge <b>Termux</b> depuis <a href="https://f-droid.org/packages/com.termux/">F-Droid</a> et ouvre-le. La version du Play Store peut ne pas marcher.</p></div>
+      <div><h3>Envoie SARTV sur la télé</h3>
+        <p>Dans Termux, tape cette ligne et accepte l'accès aux fichiers :</p>
+        <p><code>termux-setup-storage</code></p>
+        <p>Puis celle-ci :</p>
+        <p><code>bash ~/storage/downloads/installer-sartv.sh</code></p>
+        <p>Entre l'adresse IP, puis le Passphrase en respectant les majuscules. SARTV s'installe et s'ouvre sur la télé.</p></div>
+      <div><h3>Garde le mode développeur actif</h3>
+        <p>Le mode développeur dure 1000 heures, environ 40 jours, même télé éteinte. Une fois par mois, rouvre l'appli Developer Mode et touche <b>Extend</b> : sinon, à la fin du temps, la télé retire SARTV et il faut la réinstaller.</p></div>
+    </div>
+    <details>
+      <summary>Ça ne marche pas ?</summary>
+      <ul>
+        <li><b>« No such file »</b> : le fichier a un autre nom, souvent avec un (1). Tape <code>ls ~/storage/downloads</code> pour le voir.</li>
+        <li><b>« Télé introuvable »</b> : Key Server est éteint, ou la tablette n'est pas sur le même Wi-Fi.</li>
+        <li><b>« Le code n'est pas bon »</b> : retape le Passphrase, une majuscule a dû sauter.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="tuto" id="autres" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>Ta télé n'est pas dans la liste ?</h2>
+    <p class="lead">Certaines télés n'acceptent pas SARTV directement : Roku, Hisense sous VIDAA, Samsung d'avant 2018, télés non connectées… Si la tienne a une prise <b>HDMI</b>, une clé ou un boîtier <b>Google TV</b> suffit.</p>
+    <div class="steps">
+      <div style="background:var(--bg)"><h3>Branche une clé Google TV</h3>
+        <p>Par exemple un boîtier <b>Google TV</b> ou une clé <b>Xiaomi TV Stick</b>. Mets-la dans la prise HDMI, puis choisis cette entrée HDMI sur la télé.</p></div>
+      <div style="background:var(--bg)"><h3>Connecte-la à ton Wi-Fi</h3>
+        <p>Suis les étapes à l'écran avec ton compte Google.</p></div>
+      <div style="background:var(--bg)"><h3>Installe SARTV</h3>
+        <p>Suis le <a href="#tele"><b>tuto Android TV et Google TV</b></a> : c'est exactement pareil.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tuto" id="pc">
+  <div class="wrap">
+    <h2>Sur ton PC Windows</h2>
+    <p class="lead">Pour Windows 10 et 11. La même interface que sur la télé, à la souris ou au clavier.</p>
+    <p style="margin:0 0 26px"><a class="btn" href="SARTV-PC.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM4 19h16v2H4z"/></svg>Télécharger SARTV pour PC</a></p>
+    <div class="steps">
+      <div><h3>Lance l'installation</h3>
+        <p>Ouvre <b>SARTV-PC.exe</b> et clique sur <b>Installer</b>. Le reste se télécharge tout seul, environ 150 Mo.</p>
+        <p>Si Windows affiche « Windows a protégé votre ordinateur », clique sur <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b> : l'appli est récente et Windows ne la connaît pas encore.</p></div>
+      <div><h3>Entre ton abonnement</h3>
+        <p>Ouvre SARTV depuis le Bureau, puis choisis <b>Identifiants Xtream</b> ou <b>Lien M3U</b>. Pour coller, fais <b>Ctrl&nbsp;+&nbsp;V</b>.</p></div>
+      <div><h3>Les raccourcis utiles</h3>
+        <p><b>F</b> ou double-clic : plein écran. <b>Espace</b> : pause. <b>Flèches</b> : avancer et reculer. <b>Molette</b> : volume. <b>Échap</b> : retour.</p></div>
+    </div>
   </div>
 </section>
 
@@ -241,6 +337,9 @@ footer strong{color:var(--ink)}
   const feats = [
     ["Accueil façon streaming", "Grande affiche, rangées qui défilent et badge « Nouveau » sur les derniers ajouts."],
     ["Films, séries et direct", "Tout est rangé par catégorie, avec les saisons et les épisodes des séries."],
+    ["Programme des chaînes", "En direct, tu vois ce qui passe, ce qui suit et le résumé, quand ton fournisseur le donne."],
+    ["Son réparé", "Un film au son DTS, une chaîne muette ou des voix décalées sur Samsung ? SARTV refait le son."],
+    ["Images pendant l'avance", "Tu vois les images du film quand tu avances, pour retrouver ta scène."],
     ["Aperçus vidéo", "Reste une seconde sur une affiche : l'aperçu du film démarre, avec le son si tu veux."],
     ["Reprise et films vus", "Un film repart là où tu t'es arrêté. Les films terminés vont dans l'onglet Vus, et tu effaces ce que tu veux."],
     ["Ma liste et recherche", "Garde tes favoris et cherche dans toute ta liste, avec ou sans accents."],
